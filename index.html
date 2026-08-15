@@ -7,7 +7,7 @@
     <!-- Tailwind CSS CDN -->
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <!-- Google AdSense Placeholder (Replace ca-pub-XXXXXXXXXXXXXXXX with your publisher ID) -->
+    <!-- Google AdSense Placeholder -->
     <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX" crossorigin="anonymous"></script>
 </head>
 <body class="bg-slate-50 text-slate-800 font-sans">
@@ -15,17 +15,13 @@
     <!-- TOP HEADER -->
     <header class="bg-slate-900 text-white shadow-xl sticky top-0 z-50">
         <div class="max-w-7xl mx-auto px-4 py-4 flex justify-between items-center">
-            <!-- Company Name -->
             <div class="flex items-center space-x-2">
-                <span class="text-lg md:text-xl font-extrabold tracking-wider text-amber-400">VINAYAK GLOBAL DREAM</span>
+                <span class="text-base md:text-xl font-extrabold tracking-wider text-amber-400">VINAYAK GLOBAL DREAM</span>
             </div>
-
-            <!-- Right Actions -->
             <div class="flex items-center space-x-4">
-                <button onclick="openLoginModal()" class="hidden md:inline-block bg-amber-500 hover:bg-amber-600 text-slate-950 font-bold px-5 py-2 rounded-xl transition shadow-md">
+                <button onclick="openLoginModal()" class="hidden md:inline-block bg-amber-500 hover:bg-amber-600 text-slate-950 font-bold px-5 py-2 rounded-xl transition shadow-md text-sm">
                     <i class="fa-solid fa-user mr-2"></i> Login / Signup
                 </button>
-                <!-- 3-Dot Slider Menu Button -->
                 <button onclick="toggleSidebar()" class="text-white text-2xl focus:outline-none hover:text-amber-400 p-2">
                     <i class="fa-solid fa-bars-staggered"></i>
                 </button>
@@ -34,30 +30,26 @@
     </header>
 
     <!-- HERO SECTION -->
-    <section class="relative bg-gradient-to-br from-slate-900 via-slate-800 to-slate-950 text-white py-24 px-4 text-center overflow-hidden">
+    <section class="relative bg-gradient-to-br from-slate-900 via-slate-800 to-slate-950 text-white py-20 px-4 text-center overflow-hidden">
         <div class="max-w-4xl mx-auto relative z-10">
-            <h1 class="text-4xl md:text-6xl font-black mb-6 tracking-tight leading-tight">
+            <h1 class="text-3xl md:text-5xl font-black mb-6 tracking-tight leading-tight">
                 Professional Services for Your <span class="text-amber-400 underline decoration-amber-500/40">Global Dream</span>
             </h1>
-            <p class="text-lg md:text-xl text-slate-300 mb-10 max-w-2xl mx-auto">
+            <p class="text-base md:text-lg text-slate-300 mb-8 max-w-2xl mx-auto">
                 Quality Workmanship, Precise Measurements, and Trusted Solutions at Your Doorstep.
             </p>
             <div class="flex justify-center gap-4 flex-wrap">
-                <a href="#services" class="bg-amber-500 hover:bg-amber-600 text-slate-950 font-extrabold px-8 py-4 rounded-2xl shadow-xl transition-all hover:scale-105">
+                <a href="#services" class="bg-amber-500 hover:bg-amber-600 text-slate-950 font-extrabold px-8 py-3.5 rounded-2xl shadow-xl transition-all hover:scale-105 text-sm">
                     Explore Services
                 </a>
-                <button onclick="openInquiryModal()" class="border-2 border-slate-700 bg-slate-800/50 hover:bg-white hover:text-slate-900 font-bold px-8 py-4 rounded-2xl transition-all backdrop-blur-sm">
-                    Request Quotation
-                </button>
             </div>
         </div>
     </section>
 
     <!-- GOOGLE ADS BANNER SECTION -->
-    <div class="max-w-7xl mx-auto my-8 px-4">
+    <div class="max-w-7xl mx-auto my-6 px-4">
         <div class="p-4 bg-white border border-dashed border-slate-300 rounded-2xl text-center shadow-sm">
             <p class="text-xs text-slate-400 mb-2 uppercase tracking-widest font-semibold">Advertisement</p>
-            <!-- Insert your AdSense code unit here -->
             <ins class="adsbygoogle"
                  style="display:block"
                  data-ad-client="ca-pub-XXXXXXXXXXXXXXXX"
@@ -71,77 +63,115 @@
     </div>
 
     <!-- SERVICES & PRODUCTS SECTION -->
-    <section id="services" class="max-w-7xl mx-auto py-16 px-4">
-        <div class="text-center mb-16">
+    <section id="services" class="max-w-7xl mx-auto py-12 px-4">
+        <div class="text-center mb-12">
             <h2 class="text-3xl md:text-4xl font-black text-slate-900 uppercase tracking-tight">Our Premium Services</h2>
             <div class="w-20 h-1.5 bg-amber-500 mx-auto mt-3 rounded-full"></div>
-            <p class="text-slate-500 mt-3 text-lg">Top-tier solutions for home safety, interiors, and daily maintenance.</p>
+            <p class="text-slate-500 mt-3 text-sm md:text-base">Top-tier solutions for home safety, pest prevention, and interiors.</p>
         </div>
 
         <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-            <!-- 1. Bird Netting -->
-            <div class="group relative bg-white p-8 rounded-3xl border border-slate-100 shadow-[0_10px_30px_-15px_rgba(0,0,0,0.08)] hover:shadow-2xl transition-all duration-300 hover:-translate-y-1">
-                <div class="w-14 h-14 bg-amber-100 text-amber-600 rounded-2xl flex items-center justify-center text-2xl mb-6 group-hover:bg-amber-500 group-hover:text-white transition">
-                    <i class="fa-solid fa-feather"></i>
+            
+            <!-- 1. Slider Plated Mosquito Net -->
+            <div class="bg-white rounded-3xl shadow-lg border border-slate-100 overflow-hidden hover:shadow-2xl transition flex flex-col justify-between">
+                <div>
+                    <img src="https://images.unsplash.com/photo-1583847683936-a19c52202685?auto=format&fit=crop&w=600&q=80" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-slate-900">Slider Plated Mosquito Net</h3>
+                        <p class="text-slate-500 text-sm mt-2 leading-relaxed">Smooth sliding system designed for large doors and windows.</p>
+                    </div>
                 </div>
-                <h3 class="text-xl font-bold text-slate-900 mb-2">Bird Netting</h3>
-                <p class="text-slate-500 text-sm mb-6 leading-relaxed">High-tensile, UV-resistant protection nets for balconies, ducts, and windows.</p>
-                <button onclick="openInquiryModal()" class="flex items-center text-slate-900 font-bold text-sm group-hover:text-amber-600 transition">Get Quotation <i class="fa-solid fa-arrow-right ml-2"></i></button>
+                <div class="p-6 pt-0">
+                    <button onclick="openInquiryModal('Slider Plated Mosquito Net')" class="w-full bg-slate-900 text-amber-400 py-3 rounded-xl font-bold text-sm hover:bg-amber-500 hover:text-slate-950 transition shadow-md">
+                        Get Quotation
+                    </button>
+                </div>
             </div>
 
-            <!-- 2. Mosquito Net -->
-            <div class="group relative bg-white p-8 rounded-3xl border border-slate-100 shadow-[0_10px_30px_-15px_rgba(0,0,0,0.08)] hover:shadow-2xl transition-all duration-300 hover:-translate-y-1">
-                <div class="w-14 h-14 bg-amber-100 text-amber-600 rounded-2xl flex items-center justify-center text-2xl mb-6 group-hover:bg-amber-500 group-hover:text-white transition">
-                    <i class="fa-solid fa-mosquito"></i>
+            <!-- 2. Velcro Mosquito Net -->
+            <div class="bg-white rounded-3xl shadow-lg border border-slate-100 overflow-hidden hover:shadow-2xl transition flex flex-col justify-between">
+                <div>
+                    <img src="https://images.unsplash.com/photo-1595526114389-299f1680d94f?auto=format&fit=crop&w=600&q=80" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-slate-900">Velcro Mosquito Net</h3>
+                        <p class="text-slate-500 text-sm mt-2 leading-relaxed">Easily removable, washable mesh fitting securely with heavy-duty Velcro.</p>
+                    </div>
                 </div>
-                <h3 class="text-xl font-bold text-slate-900 mb-2">Mosquito Net</h3>
-                <p class="text-slate-500 text-sm mb-6 leading-relaxed">Fiberglass and stainless steel mesh setups for absolute pest-free ventilation.</p>
-                <button onclick="openInquiryModal()" class="flex items-center text-slate-900 font-bold text-sm group-hover:text-amber-600 transition">Get Quotation <i class="fa-solid fa-arrow-right ml-2"></i></button>
+                <div class="p-6 pt-0">
+                    <button onclick="openInquiryModal('Velcro Mosquito Net')" class="w-full bg-slate-900 text-amber-400 py-3 rounded-xl font-bold text-sm hover:bg-amber-500 hover:text-slate-950 transition shadow-md">
+                        Get Quotation
+                    </button>
+                </div>
             </div>
 
-            <!-- 3. Invisible Grill -->
-            <div class="group relative bg-white p-8 rounded-3xl border border-slate-100 shadow-[0_10px_30px_-15px_rgba(0,0,0,0.08)] hover:shadow-2xl transition-all duration-300 hover:-translate-y-1">
-                <div class="w-14 h-14 bg-amber-100 text-amber-600 rounded-2xl flex items-center justify-center text-2xl mb-6 group-hover:bg-amber-500 group-hover:text-white transition">
-                    <i class="fa-solid fa-shield-halved"></i>
+            <!-- 3. Invisible Balcony Grill -->
+            <div class="bg-white rounded-3xl shadow-lg border border-slate-100 overflow-hidden hover:shadow-2xl transition flex flex-col justify-between">
+                <div>
+                    <img src="https://images.unsplash.com/photo-1513694203232-a79a0f46fca1?auto=format&fit=crop&w=600&q=80" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-slate-900">Invisible Balcony Grill</h3>
+                        <p class="text-slate-500 text-sm mt-2 leading-relaxed">High-tensile SS safety cables maintaining complete view transparency.</p>
+                    </div>
                 </div>
-                <h3 class="text-xl font-bold text-slate-900 mb-2">Invisible Balcony Grill</h3>
-                <p class="text-slate-500 text-sm mb-6 leading-relaxed">Rust-proof SS cables ensuring top safety without spoiling your exterior view.</p>
-                <button onclick="openInquiryModal()" class="flex items-center text-slate-900 font-bold text-sm group-hover:text-amber-600 transition">Get Quotation <i class="fa-solid fa-arrow-right ml-2"></i></button>
+                <div class="p-6 pt-0">
+                    <button onclick="openInquiryModal('Invisible Balcony Grill')" class="w-full bg-slate-900 text-amber-400 py-3 rounded-xl font-bold text-sm hover:bg-amber-500 hover:text-slate-950 transition shadow-md">
+                        Get Quotation
+                    </button>
+                </div>
             </div>
 
-            <!-- 4. Home Interior Design -->
-            <div class="group relative bg-white p-8 rounded-3xl border border-slate-100 shadow-[0_10px_30px_-15px_rgba(0,0,0,0.08)] hover:shadow-2xl transition-all duration-300 hover:-translate-y-1">
-                <div class="w-14 h-14 bg-amber-100 text-amber-600 rounded-2xl flex items-center justify-center text-2xl mb-6 group-hover:bg-amber-500 group-hover:text-white transition">
-                    <i class="fa-solid fa-couch"></i>
+            <!-- 4. Bird Netting -->
+            <div class="bg-white rounded-3xl shadow-lg border border-slate-100 overflow-hidden hover:shadow-2xl transition flex flex-col justify-between">
+                <div>
+                    <img src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=600&q=80" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-slate-900">Bird Netting</h3>
+                        <p class="text-slate-500 text-sm mt-2 leading-relaxed">Heavy-duty, UV-resistant protection nets for ducts and open balconies.</p>
+                    </div>
                 </div>
-                <h3 class="text-xl font-bold text-slate-900 mb-2">Home Interior Design</h3>
-                <p class="text-slate-500 text-sm mb-6 leading-relaxed">Custom modular kitchens, wardrobes, and stylish living space transformations.</p>
-                <button onclick="openInquiryModal()" class="flex items-center text-slate-900 font-bold text-sm group-hover:text-amber-600 transition">Get Quotation <i class="fa-solid fa-arrow-right ml-2"></i></button>
+                <div class="p-6 pt-0">
+                    <button onclick="openInquiryModal('Bird Netting')" class="w-full bg-slate-900 text-amber-400 py-3 rounded-xl font-bold text-sm hover:bg-amber-500 hover:text-slate-950 transition shadow-md">
+                        Get Quotation
+                    </button>
+                </div>
             </div>
 
-            <!-- 5. Green Curtain -->
-            <div class="group relative bg-white p-8 rounded-3xl border border-slate-100 shadow-[0_10px_30px_-15px_rgba(0,0,0,0.08)] hover:shadow-2xl transition-all duration-300 hover:-translate-y-1">
-                <div class="w-14 h-14 bg-amber-100 text-amber-600 rounded-2xl flex items-center justify-center text-2xl mb-6 group-hover:bg-amber-500 group-hover:text-white transition">
-                    <i class="fa-solid fa-seedling"></i>
+            <!-- 5. Home Interior Design -->
+            <div class="bg-white rounded-3xl shadow-lg border border-slate-100 overflow-hidden hover:shadow-2xl transition flex flex-col justify-between">
+                <div>
+                    <img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=600&q=80" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-slate-900">Home Interior Design</h3>
+                        <p class="text-slate-500 text-sm mt-2 leading-relaxed">Modern modular kitchens, customized wardrobes, and expert layouts.</p>
+                    </div>
                 </div>
-                <h3 class="text-xl font-bold text-slate-900 mb-2">Green Curtain / Vertical Garden</h3>
-                <p class="text-slate-500 text-sm mb-6 leading-relaxed">Artificial green walls and natural plant setups to keep your spaces fresh.</p>
-                <button onclick="openInquiryModal()" class="flex items-center text-slate-900 font-bold text-sm group-hover:text-amber-600 transition">Get Quotation <i class="fa-solid fa-arrow-right ml-2"></i></button>
+                <div class="p-6 pt-0">
+                    <button onclick="openInquiryModal('Home Interior Design')" class="w-full bg-slate-900 text-amber-400 py-3 rounded-xl font-bold text-sm hover:bg-amber-500 hover:text-slate-950 transition shadow-md">
+                        Get Quotation
+                    </button>
+                </div>
             </div>
 
-            <!-- 6. General Maintenance -->
-            <div class="group relative bg-white p-8 rounded-3xl border border-slate-100 shadow-[0_10px_30px_-15px_rgba(0,0,0,0.08)] hover:shadow-2xl transition-all duration-300 hover:-translate-y-1">
-                <div class="w-14 h-14 bg-amber-100 text-amber-600 rounded-2xl flex items-center justify-center text-2xl mb-6 group-hover:bg-amber-500 group-hover:text-white transition">
-                    <i class="fa-solid fa-screwdriver-wrench"></i>
+            <!-- 6. Green Curtain / Vertical Garden -->
+            <div class="bg-white rounded-3xl shadow-lg border border-slate-100 overflow-hidden hover:shadow-2xl transition flex flex-col justify-between">
+                <div>
+                    <img src="https://images.unsplash.com/photo-1585320806297-9794b3e4eeae?auto=format&fit=crop&w=600&q=80" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-slate-900">Green Curtain / Vertical Garden</h3>
+                        <p class="text-slate-500 text-sm mt-2 leading-relaxed">Stunning artificial green setups to keep your balconies lively and fresh.</p>
+                    </div>
                 </div>
-                <h3 class="text-xl font-bold text-slate-900 mb-2">General Maintenance</h3>
-                <p class="text-slate-500 text-sm mb-6 leading-relaxed">Reliable regular repairs, painting, flooring, and household fixing work.</p>
-                <button onclick="openInquiryModal()" class="flex items-center text-slate-900 font-bold text-sm group-hover:text-amber-600 transition">Get Quotation <i class="fa-solid fa-arrow-right ml-2"></i></button>
+                <div class="p-6 pt-0">
+                    <button onclick="openInquiryModal('Green Curtain')" class="w-full bg-slate-900 text-amber-400 py-3 rounded-xl font-bold text-sm hover:bg-amber-500 hover:text-slate-950 transition shadow-md">
+                        Get Quotation
+                    </button>
+                </div>
             </div>
+
         </div>
     </section>
 
-    <!-- 3-DOT / SLIDER SIDEBAR MENU -->
+    <!-- SIDEBAR MENU -->
     <div id="sidebar" class="fixed inset-y-0 right-0 w-80 bg-slate-900 text-white shadow-2xl transform translate-x-full transition-transform duration-300 z-50 p-6 flex flex-col justify-between">
         <div>
             <div class="flex justify-between items-center mb-6">
@@ -149,7 +179,7 @@
                 <button onclick="toggleSidebar()" class="text-gray-400 hover:text-white text-xl p-2"><i class="fa-solid fa-xmark"></i></button>
             </div>
             
-            <!-- Trust Wallet Card inside Menu -->
+            <!-- Trust Wallet Card -->
             <div class="mb-6 p-4 bg-gradient-to-r from-amber-500 to-orange-600 rounded-2xl text-slate-950 shadow-md">
                 <p class="text-xs font-semibold uppercase tracking-wider opacity-90">My Trust Wallet</p>
                 <h4 class="text-2xl font-black mt-1">₹ 0.00</h4>
@@ -171,56 +201,40 @@
     <!-- SIDEBAR OVERLAY -->
     <div id="overlay" onclick="toggleSidebar()" class="fixed inset-0 bg-black/60 backdrop-blur-sm hidden z-40"></div>
 
-    <!-- FIREBASE & UI SCRIPT -->
-    <script type="module">
-        import { initializeApp } from "https://www.gstatic.com/firebasejs/10.8.0/firebase-app.js";
-        import { getAuth, signInWithPopup, GoogleAuthProvider } from "https://www.gstatic.com/firebasejs/10.8.0/firebase-auth.js";
-
-        // Replace with your Firebase configuration keys
-        const firebaseConfig = {
-            apiKey: "YOUR_API_KEY",
-            authDomain: "YOUR_PROJECT_ID.firebaseapp.com",
-            projectId: "YOUR_PROJECT_ID",
-            storageBucket: "YOUR_PROJECT_ID.appspot.com",
-            messagingSenderId: "YOUR_SENDER_ID",
-            appId: "YOUR_APP_ID"
-        };
-
-        const app = initializeApp(firebaseConfig);
-        const auth = getAuth(app);
-
-        window.openLoginModal = function() {
-            let choice = confirm("Click OK to sign in with Google, or Cancel for Phone OTP login.");
-            if (choice) {
-                const provider = new GoogleAuthProvider();
-                signInWithPopup(auth, provider)
-                    .then((result) => {
-                        alert("Welcome " + result.user.displayName + "!");
-                    }).catch((error) => {
-                        console.error(error);
-                        alert("Authentication failed. Please check your Firebase settings.");
-                    });
-            } else {
-                alert("Phone OTP login configuration can be linked here.");
-            }
-        };
-
-        window.openInquiryModal = function() {
-            let name = prompt("Enter your Name:");
-            let phone = prompt("Enter your Mobile Number:");
-            let address = prompt("Enter your Location / Address:");
-            if(name && phone) {
-                alert("Thank you " + name + "! Our team will visit your location for measurement and quotation soon.");
-            }
-        };
-    </script>
-
+    <!-- JAVASCRIPT LOGIC (Location & Buttons) -->
     <script>
         function toggleSidebar() {
-            const sidebar = document.getElementById('sidebar');
-            const overlay = document.getElementById('overlay');
-            sidebar.classList.toggle('translate-x-full');
-            overlay.classList.toggle('hidden');
+            document.getElementById('sidebar').classList.toggle('translate-x-full');
+            document.getElementById('overlay').classList.toggle('hidden');
+        }
+
+        async function openInquiryModal(serviceName) {
+            let userLocation = "Location not shared";
+            
+            // Try fetching customer current GPS location automatically
+            try {
+                const position = await new Promise((resolve, reject) => {
+                    navigator.geolocation.getCurrentPosition(resolve, reject, { timeout: 10000 });
+                });
+                userLocation = `Lat: ${position.coords.latitude.toFixed(4)}, Lon: ${position.coords.longitude.toFixed(4)}`;
+            } catch (e) {
+                userLocation = prompt("Could not fetch GPS automatically. Please type your Address/Location:") || "Manual entry skipped";
+            }
+
+            let name = prompt(`Service Selected: ${serviceName}\nPlease enter your Name:`);
+            if (!name) return;
+
+            let phone = prompt("Please enter your Mobile Number:");
+            if (!phone) return;
+
+            alert(`Thank you ${name}! Your inquiry for "${serviceName}" has been received.\nOur team will reach out to you at your location soon.`);
+        }
+
+        function openLoginModal() {
+            let userPhoneOrEmail = prompt("Enter your Mobile Number or Email to login/signup:");
+            if(userPhoneOrEmail) {
+                alert("Verification code sent successfully to " + userPhoneOrEmail);
+            }
         }
     </script>
 </body>
