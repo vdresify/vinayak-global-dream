@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vinayak Global Dream | Professional Services</title>
+    <!-- Tailwind CSS CDN for professional design -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="bg-gray-50 text-gray-800 font-sans">
+
+    <!-- TOP HEADER -->
+    <header class="bg-slate-900 text-white shadow-md sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 py-4 flex justify-between items-center">
+            <!-- Company Logo / Name -->
+            <div class="flex items-center space-x-2">
+                <span class="text-lg md:text-xl font-bold tracking-wider text-amber-400">VINAYAK GLOBAL DREAM</span>
+            </div>
+
+            <!-- Right Actions (Login & 3-Dot Slider Menu) -->
+            <div class="flex items-center space-x-4">
+                <button onclick="openLoginModal()" class="hidden md:inline-block bg-amber-500 hover:bg-amber-600 text-slate-950 font-semibold px-4 py-2 rounded-lg transition">
+                    <i class="fa-solid fa-user"></i> Login / Signup
+                </button>
+                <!-- 3-Dot / Hamburger Menu Button -->
+                <button onclick="toggleSidebar()" class="text-white text-2xl focus:outline-none hover:text-amber-400 p-2">
+                    <i class="fa-solid fa-bars-staggered"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO SECTION (100% English & Professional) -->
+    <section class="relative bg-slate-900 text-white py-24 px-4 text-center">
+        <div class="max-w-4xl mx-auto">
+            <h1 class="text-4xl md:text-6xl font-extrabold mb-6 tracking-tight">
+                Professional Services for Your <span class="text-amber-400">Global Dream</span>
+            </h1>
+            <p class="text-lg md:text-xl text-gray-300 mb-8">
+                Quality Workmanship, Precise Measurements, and Trusted Quotations at Your Doorstep.
+            </p>
+            <div class="flex justify-center gap-4 flex-wrap">
+                <a href="#services" class="bg-amber-500 hover:bg-amber-600 text-slate-950 font-bold px-8 py-3 rounded-xl shadow-lg transition">
+                    Explore Services
+                </a>
+                <button onclick="openInquiryModal()" class="border border-white hover:bg-white hover:text-slate-900 font-bold px-8 py-3 rounded-xl transition">
+                    Request Quotation
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- FEATURED PRODUCTS & SERVICES -->
+    <section id="services" class="max-w-7xl mx-auto py-16 px-4">
+        <div class="text-center mb-12">
+            <h2 class="text-3xl font-bold text-slate-900">Our Services & Products</h2>
+            <p class="text-gray-600 mt-2">Check out our professional offerings with standard measurements and pricing.</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <!-- Service Card 1 -->
+            <div class="bg-white rounded-2xl shadow-md overflow-hidden border border-gray-100 hover:shadow-xl transition">
+                <img src="https://images.unsplash.com/photo-1589939705384-5185137a7f0f?auto=format&fit=crop&w=600&q=80" alt="Painting" class="w-full h-48 object-cover">
+                <div class="p-6">
+                    <h3 class="text-xl font-bold text-slate-900">Professional Painting</h3>
+                    <p class="text-gray-500 text-sm mt-1">Starting Price: <span class="font-semibold text-slate-900">$99 / Unit</span></p>
+                    <p class="text-gray-600 mt-3 text-sm">Includes complete wall prep, measurement, and premium finish coats.</p>
+                    <button onclick="openInquiryModal()" class="mt-5 w-full bg-slate-900 text-white py-2 rounded-lg font-medium hover:bg-slate-800 transition">Book Measurement</button>
+                </div>
+            </div>
+
+            <!-- Service Card 2 -->
+            <div class="bg-white rounded-2xl shadow-md overflow-hidden border border-gray-100 hover:shadow-xl transition">
+                <img src="https://images.unsplash.com/photo-1541123437800-1bb1317badc2?auto=format&fit=crop&w=600&q=80" alt="Carpentry" class="w-full h-48 object-cover">
+                <div class="p-6">
+                    <h3 class="text-xl font-bold text-slate-900">Custom Carpentry</h3>
+                    <p class="text-gray-500 text-sm mt-1">Starting Price: <span class="font-semibold text-slate-900">$49 / Unit</span></p>
+                    <p class="text-gray-600 mt-3 text-sm">Tailored woodwork solutions with accurate site dimensions.</p>
+                    <button onclick="openInquiryModal()" class="mt-5 w-full bg-slate-900 text-white py-2 rounded-lg font-medium hover:bg-slate-800 transition">Book Measurement</button>
+                </div>
+            </div>
+
+            <!-- Service Card 3 -->
+            <div class="bg-white rounded-2xl shadow-md overflow-hidden border border-gray-100 hover:shadow-xl transition">
+                <img src="https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=600&q=80" alt="Repair" class="w-full h-48 object-cover">
+                <div class="p-6">
+                    <h3 class="text-xl font-bold text-slate-900">Home Maintenance</h3>
+                    <p class="text-gray-500 text-sm mt-1">Starting Price: <span class="font-semibold text-slate-900">$29 / Hour</span></p>
+                    <p class="text-gray-600 mt-3 text-sm">Expert technicians for rapid fixes and regular maintenance.</p>
+                    <button onclick="openInquiryModal()" class="mt-5 w-full bg-slate-900 text-white py-2 rounded-lg font-medium hover:bg-slate-800 transition">Book Measurement</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3-DOT / SLIDER SIDEBAR MENU -->
+    <div id="sidebar" class="fixed inset-y-0 right-0 w-80 bg-slate-900 text-white shadow-2xl transform translate-x-full transition-transform duration-300 z-50 p-6 flex flex-col justify-between">
+        <div>
+            <div class="flex justify-between items-center mb-8">
+                <h3 class="text-xl font-bold text-amber-400">Navigation Menu</h3>
+                <button onclick="toggleSidebar()" class="text-gray-400 hover:text-white text-xl"><i class="fa-solid fa-xmark"></i></button>
+            </div>
+            <ul class="space-y-4">
+                <li><a href="#" class="block py-2 px-3 rounded hover:bg-slate-800"><i class="fa-solid fa-house mr-3"></i> Home</a></li>
+                <li><a href="#services" class="block py-2 px-3 rounded hover:bg-slate-800"><i class="fa-solid fa-box mr-3"></i> Services & Products</a></li>
+                <li><a href="#" onclick="openLoginModal()" class="block py-2 px-3 rounded hover:bg-slate-800"><i class="fa-solid fa-user-lock mr-3"></i> Login / Signup</a></li>
+                <li><a href="#" class="block py-2 px-3 rounded hover:bg-slate-800"><i class="fa-solid fa-hand-holding-heart mr-3"></i> Charity & Wallet (Daan)</a></li>
+                <li><a href="#" class="block py-2 px-3 rounded hover:bg-slate-800"><i class="fa-solid fa-globe mr-3"></i> Change Language (12 Options)</a></li>
+            </ul>
+        </div>
+        <div class="text-xs text-gray-500 text-center">
+            &copy; 2026 Vinayak Global Dream. All rights reserved.
+        </div>
+    </div>
+
+    <!-- SIDEBAR OVERLAY -->
+    <div id="overlay" onclick="toggleSidebar()" class="fixed inset-0 bg-black opacity-50 hidden z-40"></div>
+
+    <!-- FIREBASE & UI SCRIPT -->
+    <script type="module">
+        import { initializeApp } from "https://www.gstatic.com/firebasejs/10.8.0/firebase-app.js";
+        import { getAuth, signInWithPopup, GoogleAuthProvider } from "https://www.gstatic.com/firebasejs/10.8.0/firebase-auth.js";
+
+        // Apna Firebase configuration yahan dalein
+        const firebaseConfig = {
+            apiKey: "YOUR_API_KEY",
+            authDomain: "YOUR_PROJECT_ID.firebaseapp.com",
+            projectId: "YOUR_PROJECT_ID",
+            storageBucket: "YOUR_PROJECT_ID.appspot.com",
+            messagingSenderId: "YOUR_SENDER_ID",
+            appId: "YOUR_APP_ID"
+        };
+
+        const app = initializeApp(firebaseConfig);
+        const auth = getAuth(app);
+
+        window.openLoginModal = function() {
+            let choice = confirm("Click OK to sign in with Google, or Cancel for Phone OTP login.");
+            if (choice) {
+                const provider = new GoogleAuthProvider();
+                signInWithPopup(auth, provider)
+                    .then((result) => {
+                        alert("Welcome " + result.user.displayName + "!");
+                    }).catch((error) => {
+                        console.error(error);
+                        alert("Authentication failed. Please check your Firebase settings.");
+                    });
+            } else {
+                alert("Phone OTP login configuration can be linked here.");
+            }
+        };
+
+        window.openInquiryModal = function() {
+            let name = prompt("Enter your Name:");
+            let phone = prompt("Enter your Mobile Number:");
+            let address = prompt("Enter your Location / Address:");
+            if(name && phone) {
+                alert("Thank you " + name + "! Our team will visit your location for measurement and quotation soon.");
+            }
+        };
+    </script>
+
+    <script>
+        function toggleSidebar() {
+            const sidebar = document.getElementById('sidebar');
+            const overlay = document.getElementById('overlay');
+            sidebar.classList.toggle('translate-x-full');
+            overlay.classList.toggle('hidden');
+        }
+    </script>
+</body>
+                      </html>
+                      
